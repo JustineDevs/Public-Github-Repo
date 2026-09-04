@@ -50,6 +50,7 @@
 |------|-------------|------|
 | Relume | AI-powered website design and wireframing tool | [Visit](https://www.relume.io/) |
 | Teal HQ | Job search and career management platform | [Visit](https://www.tealhq.com/) |
+| ResumeAI | Free ATS checker + State of ATS 2026 dataset; optional paid leaderboard placement | [Visit](https://withresumeai.com/) |
 | DeepL Translator | AI-powered translation service | [Visit](https://www.deepl.com/en/translator) |
 | Filemail | Large file sharing and transfer service | [Visit](https://www.filemail.com/) |
 | Page Ruler | Chrome extension for measuring and analyzing web page elements | [Chrome Web Store](https://chromewebstore.google.com/detail/page-ruler/jcbmcnpepaddcedmjdcmhbekjhbfnlff) |
