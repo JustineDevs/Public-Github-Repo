@@ -9,6 +9,7 @@
 | DeepSite | AI-powered website analysis tool | [Visit](https://huggingface.co/spaces/enzostvs/deepsite) |
 | GitToDo App | Responsive Kanban board for managing TODO.md files on GitHub with drag-and-drop functionality | [GitHub Marketplace](https://github.com/marketplace/gittodo-app) |
 | GitSearchAI | AI-powered GitHub repository search and discovery tool for finding relevant code and projects | [Visit](https://www.gitsearchai.com/) |
+| Health Vietnam | 60 free browser-private clinical & nutrition calculators (60/60 MCP & JSON API), 52 health quizzes across 28 specialties, zero-auth Streamable HTTP MCP (12 read-only tools), 5 CC-BY-4.0 SKILL.md skills, and 134,700+ Vietnam healthcare & BHYT facilities (educational, Zero-PHI) | [Visit](https://healthvietnam.com) |
 
 ## AI & Creative Tools
 
